@@ -13,7 +13,7 @@ const stats: Stat[] = [
 
 export function AboutSection() {
   return (
-    <section id="sobre" className="scroll-mt-16 bg-cream py-20">
+    <section id="sobre" className="scroll-mt-28 md:scroll-mt-16 bg-cream py-20">
       <div className="mx-auto grid max-w-6xl items-center gap-12 px-6 md:grid-cols-2">
         <div>
           <h2 className="text-3xl font-bold tracking-tight text-zinc-900">

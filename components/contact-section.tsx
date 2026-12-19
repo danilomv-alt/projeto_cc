@@ -2,7 +2,7 @@ import { siteConfig } from "@/lib/site-config";
 
 export function ContactSection() {
   return (
-    <section id="contato" className="scroll-mt-16 bg-brand py-20 text-white">
+    <section id="contato" className="scroll-mt-28 md:scroll-mt-16 bg-brand py-20 text-white">
       <div className="mx-auto grid max-w-6xl gap-12 px-6 md:grid-cols-2 md:items-center">
         <div>
           <h2 className="text-3xl font-bold tracking-tight">Venha nos visitar!</h2>

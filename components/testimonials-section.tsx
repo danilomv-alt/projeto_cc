@@ -24,7 +24,7 @@ const testimonials: Testimonial[] = [
 
 export function TestimonialsSection() {
   return (
-    <section id="depoimentos" className="scroll-mt-16 py-20">
+    <section id="depoimentos" className="scroll-mt-28 md:scroll-mt-16 py-20">
       <div className="mx-auto max-w-6xl px-6">
         <h2 className="mb-12 text-center text-3xl font-bold tracking-tight text-zinc-900">
           O que dizem os tutores

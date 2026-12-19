@@ -29,7 +29,7 @@ const services: Service[] = [
 
 export function ServicesSection() {
   return (
-    <section id="servicos" className="scroll-mt-16 py-20">
+    <section id="servicos" className="scroll-mt-28 md:scroll-mt-16 py-20">
       <div className="mx-auto max-w-6xl px-6">
         <div className="mx-auto mb-12 max-w-2xl text-center">
           <h2 className="text-3xl font-bold tracking-tight text-zinc-900">Nossos serviços</h2>
