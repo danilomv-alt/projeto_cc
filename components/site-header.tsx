@@ -10,7 +10,7 @@ export function SiteHeader() {
         </a>
         <nav
           aria-label="Principal"
-          className="col-span-2 row-start-2 flex justify-between gap-4 overflow-x-auto md:gap-8"
+          className="col-span-2 row-start-2 flex justify-between gap-2 overflow-x-auto md:gap-8"
         >
           {siteConfig.nav.map((link) => (
             <a
