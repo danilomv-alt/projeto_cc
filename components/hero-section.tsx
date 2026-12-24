@@ -34,7 +34,7 @@ export function HeroSection() {
         </div>
         <div
           aria-hidden="true"
-          className="flex aspect-square items-center justify-center rounded-full bg-orange-100 text-[8rem] leading-none md:text-[10rem]"
+          className="flex aspect-square items-center justify-center rounded-full bg-orange-100 whitespace-nowrap text-[5rem] leading-none sm:text-[8rem] md:text-[6rem] lg:text-[8rem] xl:text-[10rem]"
         >
           🐶🐱
         </div>

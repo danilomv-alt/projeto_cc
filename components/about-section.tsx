@@ -27,9 +27,9 @@ export function AboutSection() {
         </div>
         <dl className="grid grid-cols-3 gap-4">
           {stats.map((stat) => (
-            <div key={stat.label} className="rounded-2xl bg-white p-5 text-center shadow-sm">
+            <div key={stat.label} className="rounded-2xl bg-white px-2 py-5 text-center lg:px-5 shadow-sm">
               <dt className="sr-only">{stat.label}</dt>
-              <dd className="text-2xl font-bold text-brand md:text-3xl">{stat.value}</dd>
+              <dd className="whitespace-nowrap text-2xl font-bold text-brand md:text-3xl">{stat.value}</dd>
               <dd className="mt-1 text-xs text-zinc-600 md:text-sm">{stat.label}</dd>
             </div>
           ))}
